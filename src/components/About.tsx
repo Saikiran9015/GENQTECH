@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Rocket, Target, Zap } from 'lucide-react'
+import { Rocket, Target } from 'lucide-react'
 
 export const About = () => {
   return (

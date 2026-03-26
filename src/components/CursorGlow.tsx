@@ -1,9 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { motion, useSpring } from 'framer-motion'
 
 export const CursorGlow = () => {
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 })
-  
   const springConfig = { damping: 25, stiffness: 150 }
   const x = useSpring(0, springConfig)
   const y = useSpring(0, springConfig)
